@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caption-chunker"
+version = "0.1.0"
+description = "3-4 word karaoke captions for Shorts/Reels/TikTok from Whisper word timings. Stdlib only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["captions", "subtitles", "whisper", "youtube-shorts", "instagram-reels", "tiktok", "karaoke", "ffmpeg"]
+
+[project.scripts]
+caption-chunker = "caption_chunker.cli:main"
+
+[tool.setuptools]
+packages = ["caption_chunker"]
