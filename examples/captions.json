@@ -1,0 +1,83 @@
+[
+  {
+    "text": "This missile launches from",
+    "start": 0.0,
+    "end": 1.45,
+    "words": [
+      {
+        "word": "This",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "word": "missile",
+        "start": 0.3,
+        "end": 0.8
+      },
+      {
+        "word": "launches",
+        "start": 0.8,
+        "end": 1.2
+      },
+      {
+        "word": "from",
+        "start": 1.2,
+        "end": 1.45
+      }
+    ]
+  },
+  {
+    "text": "a moving train.",
+    "start": 1.45,
+    "end": 2.35,
+    "words": [
+      {
+        "word": "a",
+        "start": 1.45,
+        "end": 1.55
+      },
+      {
+        "word": "moving",
+        "start": 1.55,
+        "end": 1.95
+      },
+      {
+        "word": "train.",
+        "start": 1.95,
+        "end": 2.35
+      }
+    ]
+  },
+  {
+    "text": "It can fly 2000 km.",
+    "start": 2.9,
+    "end": 4.2,
+    "words": [
+      {
+        "word": "It",
+        "start": 2.9,
+        "end": 3.05
+      },
+      {
+        "word": "can",
+        "start": 3.05,
+        "end": 3.2
+      },
+      {
+        "word": "fly",
+        "start": 3.2,
+        "end": 3.4
+      },
+      {
+        "word": "2000",
+        "start": 3.4,
+        "end": 3.9
+      },
+      {
+        "word": "km.",
+        "start": 3.9,
+        "end": 4.2
+      }
+    ]
+  }
+]
